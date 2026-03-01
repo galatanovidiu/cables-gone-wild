@@ -51,11 +51,7 @@ const posts = (await getCollection('blog')).sort(
 				transform: translateY(-4px);
 				box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 			}
-			.post-card img {
-				width: 100%;
-				height: 200px;
-				object-fit: cover;
-			}
+			/* images disabled */
 			.post-card-content {
 				padding: 1.5rem;
 			}
@@ -87,7 +83,7 @@ const posts = (await getCollection('blog')).sort(
 			<section class="posts-grid">
 				{posts.map((post) => (
 					<a href={`/blog/${post.id}/`} class="post-card">
-						<img src={post.data.heroImage || '/blog-placeholder-1.jpg'} alt="" />
+						{/* Hero images disabled for now */}
 						<div class="post-card-content">
 							<time><FormattedDate date={post.data.pubDate} /></time>
 							<h2>{post.data.title}</h2>

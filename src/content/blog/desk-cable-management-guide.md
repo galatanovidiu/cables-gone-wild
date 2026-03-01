@@ -2,7 +2,6 @@
 title: 'How to Hide Cables Under Your Desk — The Complete Guide'
 description: 'Step-by-step instructions to eliminate cable clutter from your desk setup. From simple fixes to full cable concealment.'
 pubDate: 'Mar 01 2026'
-heroImage: '/blog-placeholder-2.jpg'
 ---
 
 You've got a beautiful desk. Nice monitor. Maybe some RGB lighting. And then you look underneath... cable nightmare. 
